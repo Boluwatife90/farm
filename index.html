@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desacboth Farm Venture</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#2e7d32;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* Hero Section */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0, 0, 0, 0.715),rgba(0, 0, 0, 0.727)),
+    url("./close-up-farmer-holding-plants_23-2149142896.avif");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#4caf50;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* Section Title */
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.2rem;
+    color:#2e7d32;
+}
+
+/* About */
+.about{
+    padding:80px 8%;
+}
+
+.about-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:12px;
+}
+
+.about-text p{
+    line-height:1.8;
+}
+
+/* Products */
+.products{
+    padding:80px 8%;
+    background:white;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card-body h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#2e7d32;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+/* Gallery */
+.gallery{
+    padding:80px 8%;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* Contact */
+.contact{
+    padding:80px 8%;
+    background:white;
+}
+
+.contact-container{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,
+.contact textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:2.5rem;
+}
+
+.about-content{
+    grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🌿 Desacboth Farm Venture</div>
+
+    <nav>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./About.html">About</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Fresh Farm Produce</h1>
+        <p>Quality Agricultural Products Directly From Our Farm</p>
+        <a href="./products.html" class="btn">View Products</a>
+    </div>
+</section>
+
+
+<section class="products" id="products">
+    <h2 class="section-title">Our Products</h2>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="./charcoal.jpg">
+            <div class="card-body">
+                <h3>Charcoal</h3>
+                <!-- <p class="price">₦15,000 / Crate</p> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./palm oil.jpg">
+            <div class="card-body">
+                <h3>Palm Oil</h3>
+                <!-- <p class="price">₦20,000 / Bag</p> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./Cashew nut.jpg">
+            <div class="card-body">
+                <h3>Cashew Nut</h3>
+                <!-- <p class="price">₦12,000 / Bag</p> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./Cocoa.jpg">
+            <div class="card-body">
+                <h3>Cocoa</h3>
+                <!-- <p class="price">₦18,000 / Bag</p> -->
+            </div>
+        </div>
+
+    </div>
+   
+</section>
+
+
+<section class="about" id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about-content">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1000" alt="Farm">
+
+        <div class="about-text">
+            <p>
+                Welcome to Desacboth Farm Venture, a trusted agricultural enterprise committed to providing fresh, high-quality, and sustainably grown farm produce. Our passion for agriculture drives us to cultivate healthy crops and deliver products that meet the needs of households, retailers, restaurants, and businesses.
+
+At Desacboth Farm Venture.
+            </p>
+            <button style="padding: 10px 20px; margin-top: 10px; background-color: #1b5e20; color: white; border: none; "><a style="color: white; text-decoration: none;" href="./About.html"> Read More </a></button>
+        </div>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2 class="section-title">Farm Gallery</h2>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800">
+        <img src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?w=800">
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 Green Harvest Farm. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you! Your message has been received.");
+});
+</script>
+
+</body>
+</html>
